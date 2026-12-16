@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Results (archived on Zenodo), generated tables and figures, datasets
+results/
+direction2_gpu/
+paper_outputs/
+data/
+*.log
+*.zip
+*.tar.gz
+
+# IIG-RL-Benchmark checkout and its environment (direction2/setup_env.sh)
+external/
+.pixi/
+
+# Personal scripts, editors, OS
+*.bat
+*.ps1
+.env
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+desktop.ini
+.DS_Store
